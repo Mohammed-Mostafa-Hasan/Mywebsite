@@ -1,0 +1,28 @@
+# dependencies / build output
+node_modules
+.next
+out
+coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# environment files (only .env.example is committed)
+.env
+.env.*
+!.env.example
+
+# Google Cloud credentials: never commit these
+*service-account*.json
+*serviceaccount*.json
+*credentials*.json
+application_default_credentials.json
+*.pem
+*.key
+.gcloud/
+
+# local tooling / OS
+.vercel
+.DS_Store
+npm-debug.log*
+.idea
+.vscode
